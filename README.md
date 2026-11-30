@@ -17,7 +17,7 @@
 | 인프라·운영 | Docker · GitLab CI/CD · GitLab Runner · AWS (EC2·S3) |
 | 분석·시뮬레이션 | OR-Tools · SQL · 데이터 정제 |
 
-## 업무별 성과
+## 프로젝트
 
 **[데이터 생산 통제 플랫폼 개발](https://kimeunyeol.github.io/projects/data-production-platform/)** · 개발 중 · 아키텍처 설계·개발
 
@@ -31,11 +31,12 @@
 | [분석 인프라 통합·전환](https://kimeunyeol.github.io/projects/infrastructure-transition/)<br>2025.01–2025.07 | 클라우드에서 사내 스토리지로 이전할 때 바꿔야 할 파일 경로, Airflow 메타데이터·로그 위치, ETL 작업 분할 기준을 정리해 후속 설계에서 검토할 항목을 남겼습니다. |
 | [제조 데이터 레이크 고도화](https://kimeunyeol.github.io/projects/data-lake-upgrade/)<br>2024.03–2024.10 | 테이블별 갱신 방식을 구분하고 원천 데이터와 Athena 조회 건수를 대조했습니다. Airflow 작업의 성공 여부와 실제 적재 건수를 각각 확인했습니다. |
 | [제조 AI 운영 백엔드 확장 구축](https://kimeunyeol.github.io/projects/manufacturing-ai-backend/)<br>2023.03–2023.12 | 신규 사업 부문의 AI 운영 인프라 구축과 모델 적용 확대에 참여했습니다. 현장대리인으로 일정과 이슈를 관리했습니다. |
-| 공공 재정 데이터 분석 플랫폼 구축<br>2023.01–2023.02 | Docker 기반 분석 환경을 구축하고 NiFi로 데이터를 수집·전달하는 흐름을 설계하고 구현했습니다. |
+| [공공 재정 데이터 분석 플랫폼 구축](https://kimeunyeol.github.io/projects/public-finance-analytics/)<br>2023.01–2023.02 | Docker 기반 분석 환경을 구축하고 NiFi로 데이터를 수집·전달하는 흐름을 설계하고 구현했습니다. |
 | [제조 AI 운영 백엔드 확산 구축](https://kimeunyeol.github.io/projects/manufacturing-ai-backend/)<br>2022.07–2022.12 | AI 운영 백엔드 구축에 참여하고 프로젝트 리더로서 협업 일정과 신규 인력 교육을 맡았습니다. |
 | [제조 AI 운영 백엔드 구축](https://kimeunyeol.github.io/projects/manufacturing-ai-backend/)<br>2021.06–2022.06 | 운영 중 데이터를 다시 수집하는 절차를 검토하고, 운영자가 재수집과 재처리를 요청할 수 있는 API를 제안했습니다. |
-| 제조 공정 데이터 수집<br>2021.02–2021.04 | CSV 수집 데이터를 일별로 적재하고 임시 테이블을 정리하는 절차를 개발했습니다. 표본 데이터로 적재와 정리가 정상 동작하는지 확인했습니다. |
-| 공공 빅데이터 플랫폼 구축<br>2020.07–2020.12 | 공공기관의 빅데이터 플랫폼 구축에 참여했습니다. |
+| [제조 공정 데이터 수집](https://kimeunyeol.github.io/projects/manufacturing-process-collection/)<br>2021.02–2021.04 | CSV 수집 데이터를 일별로 적재하고 임시 테이블을 정리하는 절차를 개발했습니다. 표본 데이터로 적재와 정리가 정상 동작하는지 확인했습니다. |
+| [공공 빅데이터 플랫폼 구축](https://kimeunyeol.github.io/projects/public-big-data-platform/)<br>2020.07–2020.12 | 공공기관의 빅데이터 플랫폼 구축에 참여했습니다. |
+| [스마트공장 MES 데이터 분석](https://kimeunyeol.github.io/projects/smart-factory-mes/)<br>2019.03–2019.06 | 제조실행시스템(MES) 데이터를 분석하고, 데이터 활용에 필요한 SQL 프로시저를 작성·검수했습니다. |
 
 ## 개인 프로젝트
 
@@ -43,8 +44,13 @@
 
 **[랩타일링크](https://reptilelink.netlify.app/)** — 개체별 체중 변화와 피딩 일정을 모바일에서 확인하고 개체 프로필을 공유할 수 있는 웹 서비스를 배포했습니다. `React` `TypeScript` `Vite` `Supabase` `Netlify`
 
-## 경력·자격
+## 경력
 
-- 응용 소프트웨어 개발 2020.06–재직 중
-- 참여 분야: 공공 빅데이터·재정 데이터 분석 플랫폼, 제조 AI 운영 백엔드, 제조 데이터 레이크, 분석 인프라 전환, 물류 운송 최적화
-- 컴퓨터공학 학사 · 정보처리기사 · SQL 개발자(SQLD)
+| 회사 · 재직 기간 | 담당 업무 |
+| --- | --- |
+| 누리꿈소프트<br>2020.06.15–재직 중 | 응용 소프트웨어 개발. 공공·제조 데이터 파이프라인과 AI 운영 백엔드를 개발하고, 보안 데이터 수집과 물류 배차 시뮬레이션을 담당했습니다. |
+| 아이티스코<br>2019.03–2019.06 · 인턴 | 스마트공장 제조실행시스템(MES) 데이터를 분석하고 SQL 프로시저를 작성·검수했습니다. |
+
+## 학력·자격
+
+컴퓨터공학 학사 · 정보처리기사 · SQL 개발자(SQLD)
