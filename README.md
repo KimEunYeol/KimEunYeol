@@ -4,7 +4,7 @@
 
 데이터를 모으고 다듬어 서비스에 연결하는 일을 해왔습니다. 공공·제조 분야에서 데이터 파이프라인과 AI 운영 백엔드를 만들고, 운영 중 생기는 지연과 오류를 살피며 일했습니다. 지금은 파이프라인의 실행 결과와 데이터 품질을 함께 확인하는 사내 플랫폼을 만들고 있습니다.
 
-[포트폴리오](https://kimeunyeol.github.io/)
+[포트폴리오](https://kimeunyeol.github.io/) · [이력서 PDF 저장](https://github.com/KimEunYeol/kimeunyeol.github.io/raw/refs/heads/main/assets/resume.pdf)
 
 ## 다루는 기술
 
