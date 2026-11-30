@@ -4,7 +4,7 @@
 
 데이터를 모으고 다듬어 서비스에 연결하는 일을 해왔습니다. 공공·제조 분야에서 데이터 파이프라인과 AI 운영 백엔드를 만들고, 운영 중 생기는 지연과 오류를 살피며 일했습니다. 지금은 파이프라인의 실행 결과와 데이터 품질을 함께 확인하는 사내 플랫폼을 만들고 있습니다.
 
-[포트폴리오](https://kimeunyeol.github.io/) · [이력서](https://kimeunyeol.github.io/resume.html) · [한 페이지 요약](https://kimeunyeol.github.io/portfolio/) · [업무 기록](https://kimeunyeol.github.io/work/)
+[포트폴리오](https://kimeunyeol.github.io/)
 
 ## 다루는 기술
 
@@ -48,7 +48,3 @@
 - 응용 소프트웨어 개발 2020.06–재직 중
 - 참여 분야: 공공 빅데이터·재정 데이터 분석 플랫폼, 제조 AI 운영 백엔드, 제조 데이터 레이크, 분석 인프라 전환, 물류 운송 최적화
 - 컴퓨터공학 학사 · 정보처리기사 · SQL 개발자(SQLD)
-
----
-
-프로젝트마다 맡은 일과 사용한 기술, 작업하며 고민한 내용을 [포트폴리오](https://kimeunyeol.github.io/)에 정리해 두었습니다.
