@@ -17,31 +17,31 @@
 | 인프라·운영 | Docker · GitLab CI/CD · GitLab Runner · AWS (EC2·S3) |
 | 분석·시뮬레이션 | OR-Tools · SQL · 데이터 정제 |
 
-## 대표 프로젝트
+## 업무별 성과
 
-**[데이터 생산 통제 플랫폼](https://kimeunyeol.github.io/projects/data-production-platform/)** · 진행 중 · 아키텍처 설계·개발  
-파이프라인 명세, 실행 결과, 품질 검사와 증거 이력을 연결하는 사내 플랫폼입니다. FastAPI·SQLite로 로컬 MVP를 만들고 정상·품질 실패·증거 누락 시나리오를 검증했습니다.
+**[데이터 생산 통제 플랫폼 개발](https://kimeunyeol.github.io/projects/data-production-platform/)** · 개발 중 · 아키텍처 설계·개발
 
-**[제조 물류 운송 최적화 시뮬레이션](https://kimeunyeol.github.io/projects/transport-optimization/)** · 2026.07 · 현장대리인, 분석·개발  
-운송 실적을 정제하고 OR-Tools로 차량·시간·거리 제약을 반영한 시뮬레이션을 개발했습니다. AS-IS와 TO-BE의 차량 수·운행 횟수·물동량을 비교했습니다.
+가상 데이터로 파이프라인을 실행하고 정상·품질 검사 실패·검사 근거 누락을 재현했습니다. 실행이 끝났어도 검사를 통과하지 못한 데이터는 사용 가능 상태가 되지 않도록 로컬 MVP에서 검증했습니다.
 
-**[데이터레이크 개발환경·운영 지원](https://kimeunyeol.github.io/projects/data-lake-environment-support/)** · 2025.12–2026.01 · 구축안 작성, CI/CD 장애 대응  
-운영 구성을 축소한 Airflow 개발환경 구축안을 작성하고, GitLab CI/CD·Runner 장애를 조치해 개발·배포를 복구했습니다.
-
-**[분석 인프라 전환 검토](https://kimeunyeol.github.io/projects/infrastructure-transition/)** · 2025.01–2025.07 · 응용 소프트웨어 개발  
-Cloud의 S3 적재 흐름을 Private IDC 공유 스토리지로 옮길 때의 파일 경로, Airflow 메타데이터·로그 저장 위치, ETL 작업 분할 항목을 검토했습니다.
-
-**[제조 데이터 레이크 고도화](https://kimeunyeol.github.io/projects/data-lake-upgrade/)** · 2024.03–2024.10 · 데이터 레이크 고도화  
-Airflow 수집 → S3 적재 → Glue·PySpark Parquet 변환 → Athena 조회 흐름에 참여했습니다. 테이블별 전체·파티션·병합 갱신 방식을 구분하고 원천과 조회 건수를 대조했습니다.
-
-**[제조 AI 운영 백엔드 구축·확장](https://kimeunyeol.github.io/projects/manufacturing-ai-backend/)** · 2021–2023 · 백엔드 개발, 외부 데이터 연계  
-SOAP 원천 수집 → Kafka 전달 → Redis 추론 데이터 → S3 이력 저장 흐름을 개발하고, 모델별 전처리·추론 컨테이너 확장에 참여했습니다.
+| 프로젝트 · 참여 기간 | 담당 업무와 결과 |
+| --- | --- |
+| [AI 기반 보안솔루션 관리 업무 효율화](https://kimeunyeol.github.io/projects/ai-security-management/)<br>2026.09.07–2026.10.30 | 현장 투입에 앞서 개발 자료와 코드를 전달했습니다. 참여 기간에는 보안 데이터 수집 원천 추가, 대상별 분류 로직 수정과 관리 업무용 에이전트 개발을 맡았습니다. |
+| [제조 물류 운송 최적화 시뮬레이션](https://kimeunyeol.github.io/projects/transport-optimization/)<br>2026.07.06–2026.09.04 | 빈 차량이 차고지로 돌아가는 구간과 여러 날에 걸친 운행을 반영해 배차 집계를 보정했습니다. 같은 물동량에서 상하차 시간에 따라 차량 수·운행 횟수·운송비가 어떻게 달라지는지 비교했습니다. |
+| [데이터레이크 추가 운영 개발](https://kimeunyeol.github.io/projects/data-lake-environment-support/)<br>2025.12.01–2025.12.31 | 데이터 삭제 로직을 테스트하고 Airflow에 로그 정리와 작업 상태 점검 기능을 추가했습니다. 이듬해 1월 후속 지원에서는 GitLab Runner 장애를 조치하고 개발·배포 재개를 확인했습니다. |
+| [분석 인프라 통합·전환](https://kimeunyeol.github.io/projects/infrastructure-transition/)<br>2025.01–2025.07 | 클라우드에서 사내 스토리지로 이전할 때 바꿔야 할 파일 경로, Airflow 메타데이터·로그 위치, ETL 작업 분할 기준을 정리해 후속 설계에서 검토할 항목을 남겼습니다. |
+| [제조 데이터 레이크 고도화](https://kimeunyeol.github.io/projects/data-lake-upgrade/)<br>2024.03–2024.10 | 테이블별 갱신 방식을 구분하고 원천 데이터와 Athena 조회 건수를 대조했습니다. Airflow 작업의 성공 여부와 실제 적재 건수를 각각 확인했습니다. |
+| [제조 AI 운영 백엔드 확장 구축](https://kimeunyeol.github.io/projects/manufacturing-ai-backend/)<br>2023.03–2023.12 | 신규 사업 부문의 AI 운영 인프라 구축과 모델 적용 확대에 참여했습니다. 현장대리인으로 일정과 이슈를 관리했습니다. |
+| 공공 재정 데이터 분석 플랫폼 구축<br>2023.01–2023.02 | Docker 기반 분석 환경을 구축하고 NiFi로 데이터를 수집·전달하는 흐름을 설계하고 구현했습니다. |
+| [제조 AI 운영 백엔드 확산 구축](https://kimeunyeol.github.io/projects/manufacturing-ai-backend/)<br>2022.07–2022.12 | AI 운영 백엔드 구축에 참여하고 프로젝트 리더로서 협업 일정과 신규 인력 교육을 맡았습니다. |
+| [제조 AI 운영 백엔드 구축](https://kimeunyeol.github.io/projects/manufacturing-ai-backend/)<br>2021.06–2022.06 | 운영 중 데이터를 다시 수집하는 절차를 검토하고, 운영자가 재수집과 재처리를 요청할 수 있는 API를 제안했습니다. |
+| 제조 공정 데이터 수집<br>2021.02–2021.04 | CSV 수집 데이터를 일별로 적재하고 임시 테이블을 정리하는 절차를 개발했습니다. 표본 데이터로 적재와 정리가 정상 동작하는지 확인했습니다. |
+| 공공 빅데이터 플랫폼 구축<br>2020.07–2020.12 | 공공기관의 빅데이터 플랫폼 구축에 참여했습니다. |
 
 ## 개인 프로젝트
 
-**[음악동아리 홈페이지](https://gain-music-club.vercel.app)** — 소개·공지·일정·공연·활동 기록을 보여주는 공개 홈페이지와 운영자용 관리 화면. `React` `Vue` `TypeScript` `Vite` · [코드](https://github.com/KimEunYeol/gain)
+**[음악동아리 홈페이지](https://gain-music-club.vercel.app)** — 방문자가 공연 일정과 활동 기록을 볼 수 있는 웹사이트를 공개했습니다. 운영자 화면도 구현했으며 로그인·저장·업로드 기능은 권한 검증 전까지 비활성화했습니다. `React` `Vue` `TypeScript` `Vite` · [코드](https://github.com/KimEunYeol/gain)
 
-**[랩타일링크](https://reptilelink.netlify.app/)** — 파충류 개체 정보와 사진, 날짜별 체중·성장 기록, 피딩 일정을 관리하고 공개 프로필로 공유하는 웹 서비스. `React` `TypeScript` `Vite` `Supabase` `Netlify`
+**[랩타일링크](https://reptilelink.netlify.app/)** — 개체별 체중 변화와 피딩 일정을 모바일에서 확인하고 개체 프로필을 공유할 수 있는 웹 서비스를 배포했습니다. `React` `TypeScript` `Vite` `Supabase` `Netlify`
 
 ## 경력·자격
 
