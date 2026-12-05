@@ -26,10 +26,11 @@
 | 프로젝트 · 참여 기간 | 담당 업무와 결과 |
 | --- | --- |
 | [AI 기반 보안솔루션 관리 업무 효율화](https://kimeunyeol.github.io/projects/ai-security-management/)<br>2026.09.07–2026.10.30 | 현장 투입에 앞서 개발 자료와 코드를 전달했습니다. 참여 기간에는 보안 데이터 수집 원천 추가, 대상별 분류 로직 수정과 관리 업무용 에이전트 개발을 맡았습니다. |
-| [제조 물류 운송 최적화 시뮬레이션](https://kimeunyeol.github.io/projects/transport-optimization/)<br>2026.07.06–2026.09.04 | 빈 차량이 차고지로 돌아가는 구간과 여러 날에 걸친 운행을 반영해 배차 집계를 보정했습니다. 같은 물동량에서 상하차 시간에 따라 차량 수·운행 횟수·운송비가 어떻게 달라지는지 비교했습니다. |
+| [제조 물류 운송 최적화 시뮬레이션](https://kimeunyeol.github.io/projects/transport-optimization/)<br>2026.07.06–2026.09.04 | **단독 PL**로 현업과 운송 데이터 요건을 협의하고 OR-Tools 배차 모델의 제약조건과 검증 기준을 정했습니다. 공차 복귀와 여러 날에 걸친 운행을 반영해 집계를 보정하고, 같은 물동량에서 차량 수·운행 횟수·운송비를 비교했습니다. |
+| [사내 데이터 워크플로우 자동화 솔루션](https://kimeunyeol.github.io/projects/internal-workflow-automation/)<br>2026.01–2026.05 | **사내 솔루션 PL**로 프로그램과 DB를 설계하고 개발 환경을 구성했습니다. Python·Airflow로 자동화 로직을 구현하고 설계·개발 산출물을 관리했습니다. |
 | [데이터레이크 추가 운영 개발](https://kimeunyeol.github.io/projects/data-lake-environment-support/)<br>2025.12.01–2025.12.31 | 데이터 삭제 로직을 테스트하고 Airflow에 로그 정리와 작업 상태 점검 기능을 추가했습니다. 이듬해 1월 후속 지원에서는 GitLab Runner 장애를 조치하고 개발·배포 재개를 확인했습니다. |
 | [분석 인프라 통합·전환](https://kimeunyeol.github.io/projects/infrastructure-transition/)<br>2025.01–2025.07 | 클라우드에서 사내 스토리지로 이전할 때 바꿔야 할 파일 경로, Airflow 메타데이터·로그 위치, ETL 작업 분할 기준을 정리해 후속 설계에서 검토할 항목을 남겼습니다. |
-| [제조 데이터 레이크 고도화](https://kimeunyeol.github.io/projects/data-lake-upgrade/)<br>2024.03–2024.10 | 테이블별 갱신 방식을 구분하고 원천 데이터와 Athena 조회 건수를 대조했습니다. Airflow 작업의 성공 여부와 실제 적재 건수를 각각 확인했습니다. |
+| [제조 데이터 레이크 고도화](https://kimeunyeol.github.io/projects/data-lake-upgrade/)<br>2024.03–2024.10 | **데이터 이관·검증을 기술적으로 이끌었습니다.** 테이블별로 전체·파티션·병합 갱신 방식을 정하고, Airflow 작업이 끝나면 원천과 Athena 조회 결과의 건수를 대조해 적재 여부를 확인했습니다. |
 | [제조 AI 운영 백엔드 확장 구축](https://kimeunyeol.github.io/projects/manufacturing-ai-backend/)<br>2023.03–2023.12 | 신규 사업 부문의 AI 운영 인프라 구축과 모델 적용 확대에 참여했습니다. 현장대리인으로 일정과 이슈를 관리했습니다. |
 | [공공 재정 데이터 분석 플랫폼 구축](https://kimeunyeol.github.io/projects/public-finance-analytics/)<br>2023.01–2023.02 | Docker 기반 분석 환경을 구축하고 NiFi로 데이터를 수집·전달하는 흐름을 설계하고 구현했습니다. |
 | [제조 AI 운영 백엔드 확산 구축](https://kimeunyeol.github.io/projects/manufacturing-ai-backend/)<br>2022.07–2022.12 | AI 운영 백엔드 구축에 참여하고 프로젝트 리더로서 협업 일정과 신규 인력 교육을 맡았습니다. |
